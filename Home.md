@@ -1,4 +1,4 @@
-In this page, you can find information on how to install and run Conilon on your network. Conilon is composed of several different elements:
+In this page, you can find information on how to install and run Conilon on your network. Conillon is composed of several different elements:
 
 * Clients: generate tasks that need to be executed
 * Workers: execute the Clients' tasks
@@ -29,12 +29,12 @@ Generate runnable jars for the following projects:
 MasterServer
  * master.jar
  * main class: CommServer
-WorkerApplication?
+WorkerApplication
  * worker.jar
  * main class: Main
-ConillonAdmin?
+ConillonAdmin
  * adm.jar
- * main class: StandAloneAdm?
+ * main class: StandAloneAdm
 
 Generate a simple library jar for the following project:
 
