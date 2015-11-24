@@ -26,13 +26,13 @@ Generate runnable jars for the following projects:
 * BaseClient
  * client.jar
  * main class: ClassCodeServer
-MasterServer
+* MasterServer
  * master.jar
  * main class: CommServer
-WorkerApplication
+* WorkerApplication
  * worker.jar
  * main class: Main
-ConillonAdmin
+* ConillonAdmin
  * adm.jar
  * main class: StandAloneAdm
 
